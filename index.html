@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GILLIX AI</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0a0f2c, #000);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 50px;
+      letter-spacing: 3px;
+      color: #00eaff;
+    }
+
+    p {
+      color: #aaa;
+      font-size: 18px;
+    }
+
+    .chat-box {
+      margin: 40px auto;
+      width: 90%;
+      max-width: 600px;
+      background: #111;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 0 20px rgba(0, 234, 255, 0.2);
+    }
+
+    input {
+      width: 80%;
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      background: #222;
+      color: white;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #00eaff;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .response {
+      margin-top: 20px;
+      text-align: left;
+      color: #ddd;
+    }
+
+    footer {
+      margin-top: 50px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>GILLIX</h1>
+  <p>Smarter than expected.</p>
+</header>
+
+<div class="chat-box">
+  <input type="text" id="userInput" placeholder="Ask GILLIX anything...">
+  <button onclick="askGILLIX()">Ask</button>
+
+  <div class="response" id="response"></div>
+</div>
+
+<footer>
+  <p>Powered by GILLIX AI ⚡</p>
+</footer>
+
+<script>
+function askGILLIX() {
+  let input = document.getElementById("userInput").value;
+  let responseBox = document.getElementById("response");
+
+  if (input === "") {
+    responseBox.innerHTML = "⚠️ Please type something.";
+    return;
+  }
+
+  // Fake AI response (you can connect real API later)
+  responseBox.innerHTML = "<b>GILLIX:</b> I'm thinking... 🤖<br><br>" +
+                          "You asked: " + input + "<br><br>" +
+                          "Upgrade: Try being more specific for a smarter answer!";
+}
+</script>
+
+</body>
+</html>
